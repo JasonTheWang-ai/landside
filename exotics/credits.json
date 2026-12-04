@@ -19,15 +19,6 @@
   },
   {
     "slug": "ferrari-roma",
-    "file": "/exotics/ferrari-roma/3.webp",
-    "title": "File:Ferrari Roma.jpg",
-    "author": "Annovi.frizio",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_Roma.jpg"
-  },
-  {
-    "slug": "ferrari-roma",
     "file": "/exotics/ferrari-roma/4.webp",
     "title": "File:Ferrari Roma-08.jpg",
     "author": "Y.Leclercq",
@@ -124,15 +115,6 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_992_Turbo_S_1X7A0413.jpg"
-  },
-  {
-    "slug": "porsche-911-turbo-s",
-    "file": "/exotics/porsche-911-turbo-s/4.webp",
-    "title": "File:Porsche 992 Turbo S 1X7A6046 (cropped).jpg",
-    "author": "Alexander Migl",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_992_Turbo_S_1X7A6046_(cropped).jpg"
   },
   {
     "slug": "aston-martin-dbs",
@@ -540,24 +522,6 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentley_BENTAYGA_SPEED.jpg"
   },
   {
-    "slug": "bentley-bentayga-speed",
-    "file": "/exotics/bentley-bentayga-speed/2.webp",
-    "title": "File:2021 Bentley Bentayga Speed.jpg",
-    "author": "MrWalkr",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Bentley_Bentayga_Speed.jpg"
-  },
-  {
-    "slug": "bentley-bentayga-speed",
-    "file": "/exotics/bentley-bentayga-speed/3.webp",
-    "title": "File:Bentley Bentayga Speed (84020).jpg",
-    "author": "Calreyn88",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Speed_(84020).jpg"
-  },
-  {
     "slug": "range-rover-sport-sv",
     "file": "/exotics/range-rover-sport-sv/1.webp",
     "title": "File:Range Rover Sport SV Edition One L461 Carbon Bronze Matte (3).jpg",
@@ -576,24 +540,6 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(10).jpg"
   },
   {
-    "slug": "lamborghini-aventador-svj",
-    "file": "/exotics/lamborghini-aventador-svj/1.webp",
-    "title": "File:Lamborghini Aventador SVJ, Paris Motor Show 2018, IMG 0656.jpg",
-    "author": "Alexander Migl",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ,_Paris_Motor_Show_2018,_IMG_0656.jpg"
-  },
-  {
-    "slug": "lamborghini-aventador-svj",
-    "file": "/exotics/lamborghini-aventador-svj/2.webp",
-    "title": "File:2019 Lamborghini Aventador SVJ LP770-4.jpg",
-    "author": "MrWalkr",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Lamborghini_Aventador_SVJ_LP770-4.jpg"
-  },
-  {
     "slug": "dodge-challenger-hellcat",
     "file": "/exotics/dodge-challenger-hellcat/1.webp",
     "title": "File:2016 Dodge Challenger Hellcat (28456827004).jpg",
@@ -601,24 +547,6 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Dodge_Challenger_Hellcat_(28456827004).jpg"
-  },
-  {
-    "slug": "dodge-challenger-hellcat",
-    "file": "/exotics/dodge-challenger-hellcat/2.webp",
-    "title": "File:Dodge Challenger Hellcat (Cruisin' At The Boardwalk '18).jpg",
-    "author": "Bull-Doser",
-    "license": "Public domain",
-    "licenseUrl": null,
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_Hellcat_(Cruisin%27_At_The_Boardwalk_%2718).jpg"
-  },
-  {
-    "slug": "dodge-challenger-hellcat",
-    "file": "/exotics/dodge-challenger-hellcat/3.webp",
-    "title": "File:Dodge Challenger SRT Hellcat 2015-20180909-RM-171853.jpg",
-    "author": "Ermell",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT_Hellcat_2015-20180909-RM-171853.jpg"
   },
   {
     "slug": "shelby-super-snake",
@@ -655,15 +583,6 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Koenigsegg_Regera_HCC23.jpg"
-  },
-  {
-    "slug": "koenigsegg-regera",
-    "file": "/exotics/koenigsegg-regera/3.webp",
-    "title": "File:Koenigsegg Regera 7197.jpg",
-    "author": "MrWalkr",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Regera_7197.jpg"
   },
   {
     "slug": "bugatti-chiron-sport",
@@ -772,5 +691,41 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_II_deep_blue_(6).jpg"
+  },
+  {
+    "slug": "lamborghini-aventador-svj",
+    "file": "/exotics/lamborghini-aventador-svj/1.webp",
+    "title": "File:Lamborghini Aventador SVJ, Paris Motor Show 2018, IMG 0656.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ,_Paris_Motor_Show_2018,_IMG_0656.jpg"
+  },
+  {
+    "slug": "lamborghini-aventador-svj",
+    "file": "/exotics/lamborghini-aventador-svj/2.webp",
+    "title": "File:Lamborghini Aventador SVJ NYIAS 2019.jpg",
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_NYIAS_2019.jpg"
+  },
+  {
+    "slug": "lamborghini-aventador-svj",
+    "file": "/exotics/lamborghini-aventador-svj/3.webp",
+    "title": "File:Lamborghini Aventador SVJ, Paris Motor Show 2018, IMG 0657.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ,_Paris_Motor_Show_2018,_IMG_0657.jpg"
+  },
+  {
+    "slug": "lamborghini-aventador-svj",
+    "file": "/exotics/lamborghini-aventador-svj/4.webp",
+    "title": "File:Paris Motor Show 2018, Paris (1Y7A1613).jpg",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A1613).jpg"
   }
 ]
