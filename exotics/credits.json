@@ -693,39 +693,21 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_II_deep_blue_(6).jpg"
   },
   {
-    "slug": "lamborghini-aventador-svj",
-    "file": "/exotics/lamborghini-aventador-svj/1.webp",
-    "title": "File:Lamborghini Aventador SVJ, Paris Motor Show 2018, IMG 0656.jpg",
-    "author": "Alexander Migl",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ,_Paris_Motor_Show_2018,_IMG_0656.jpg"
+    "slug": "lamborghini-aventador-svj-roadster",
+    "file": "/exotics/lamborghini-aventador-svj-roadster/1.webp",
+    "title": "File:2020 Lamborghini Aventador SVJ Roadster 2.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Lamborghini_Aventador_SVJ_Roadster_2.jpg"
   },
   {
-    "slug": "lamborghini-aventador-svj",
-    "file": "/exotics/lamborghini-aventador-svj/2.webp",
-    "title": "File:Lamborghini Aventador SVJ NYIAS 2019.jpg",
-    "author": "Kevauto",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_NYIAS_2019.jpg"
-  },
-  {
-    "slug": "lamborghini-aventador-svj",
-    "file": "/exotics/lamborghini-aventador-svj/3.webp",
-    "title": "File:Lamborghini Aventador SVJ, Paris Motor Show 2018, IMG 0657.jpg",
-    "author": "Alexander Migl",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ,_Paris_Motor_Show_2018,_IMG_0657.jpg"
-  },
-  {
-    "slug": "lamborghini-aventador-svj",
-    "file": "/exotics/lamborghini-aventador-svj/4.webp",
-    "title": "File:Paris Motor Show 2018, Paris (1Y7A1613).jpg",
-    "author": "Matti Blume",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A1613).jpg"
+    "slug": "lamborghini-aventador-svj-roadster",
+    "file": "/exotics/lamborghini-aventador-svj-roadster/2.webp",
+    "title": "File:Lamborghini Aventador SVJ Roadster in Strasbourg, France.jpg",
+    "author": "Alexandre Prevot",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_Roadster_in_Strasbourg,_France.jpg"
   }
 ]
